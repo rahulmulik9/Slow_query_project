@@ -1,7 +1,9 @@
 package com.rahul.too_much_data.entity;
 
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 import jakarta.persistence.*;
 import lombok.Getter;
@@ -21,7 +23,9 @@ public class Department {
 
     private String name;
 
-    // LAZY is already the default here, written only to make it clear
     @OneToMany(mappedBy = "department", fetch = FetchType.LAZY)
-    private List<Employee> employees = new ArrayList<>();
+    private Set<Employee> employees = new HashSet<>();
+
+    @OneToMany(mappedBy = "department", fetch = FetchType.LAZY)
+    private Set<Project> projects = new HashSet<>();
 }
