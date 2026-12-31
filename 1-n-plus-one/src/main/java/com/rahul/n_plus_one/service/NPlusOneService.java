@@ -1,14 +1,14 @@
-package com.rahul.n_plus_one.service;
+package com.rahul.lazy_exception.service;
 
 import java.util.List;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import com.rahul.n_plus_one.dto.NPlusOneResponse;
-import com.rahul.n_plus_one.entity.Department;
-import com.rahul.n_plus_one.repository.DepartmentRepository;
-import com.rahul.n_plus_one.util.QueryCounter;
+import com.rahul.lazy_exception.dto.NPlusOneResponse;
+import com.rahul.lazy_exception.entity.Department;
+import com.rahul.lazy_exception.repository.DepartmentRepository;
+import com.rahul.lazy_exception.util.QueryCounter;
 
 import lombok.RequiredArgsConstructor;
 

@@ -1,4 +1,4 @@
-package com.rahul.n_plus_one;
+package com.rahul.lazy_exception;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

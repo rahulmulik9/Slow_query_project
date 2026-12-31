@@ -1,9 +1,9 @@
-package com.rahul.n_plus_one.repository;
+package com.rahul.lazy_exception.repository;
 
 import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.EntityGraph;
-import com.rahul.n_plus_one.entity.Department;
+import com.rahul.lazy_exception.entity.Department;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 

@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: n-plus-one
+  datasource:
+    url: jdbc:postgresql://localhost:5433/db_slow_query_practice
+    username: postgres
+    password: postgres
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        generate_statistics: true

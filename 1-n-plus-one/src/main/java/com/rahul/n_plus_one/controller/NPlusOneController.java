@@ -1,12 +1,12 @@
-package com.rahul.n_plus_one.controller;
+package com.rahul.lazy_exception.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.rahul.n_plus_one.dto.NPlusOneResponse;
-import com.rahul.n_plus_one.service.NPlusOneService;
+import com.rahul.lazy_exception.dto.NPlusOneResponse;
+import com.rahul.lazy_exception.service.NPlusOneService;
 
 import lombok.RequiredArgsConstructor;
 

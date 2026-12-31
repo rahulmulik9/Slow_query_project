@@ -1,4 +1,4 @@
-package com.rahul.n_plus_one.entity;
+package com.rahul.lazy_exception.entity;
 
 import java.math.BigDecimal;
 

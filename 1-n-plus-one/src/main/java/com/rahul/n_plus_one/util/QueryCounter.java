@@ -1,4 +1,4 @@
-package com.rahul.n_plus_one.util;
+package com.rahul.lazy_exception.util;
 
 import org.hibernate.SessionFactory;
 import org.hibernate.stat.Statistics;

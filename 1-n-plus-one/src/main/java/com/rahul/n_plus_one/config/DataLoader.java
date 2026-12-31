@@ -1,4 +1,4 @@
-package com.rahul.n_plus_one.config;
+package com.rahul.lazy_exception.config;
 
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.jdbc.core.JdbcTemplate;

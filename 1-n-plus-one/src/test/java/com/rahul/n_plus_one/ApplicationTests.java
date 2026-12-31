@@ -1,4 +1,4 @@
-package com.rahul.n_plus_one;
+package com.rahul.lazy_exception;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
