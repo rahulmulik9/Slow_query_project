@@ -1,4 +1,4 @@
-package com.rahul.lazy_exception;
+package com.rahul.slow_search;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

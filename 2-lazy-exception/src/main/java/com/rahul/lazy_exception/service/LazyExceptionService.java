@@ -1,10 +1,10 @@
-package com.rahul.lazy_exception.service;
+package com.rahul.slow_search.service;
 
 import org.springframework.stereotype.Service;
 
-import com.rahul.lazy_exception.dto.LazyExceptionResponse;
-import com.rahul.lazy_exception.entity.Department;
-import com.rahul.lazy_exception.repository.DepartmentRepository;
+import com.rahul.slow_search.dto.LazyExceptionResponse;
+import com.rahul.slow_search.entity.Department;
+import com.rahul.slow_search.repository.DepartmentRepository;
 
 import lombok.RequiredArgsConstructor;
 
@@ -28,6 +28,26 @@ public class LazyExceptionService {
         Department department = departmentRepository.findById(1L).orElseThrow();
 
         // Error here: the employees were never loaded
+        int employees = department.getEmployees().size();
+
+        return new LazyExceptionResponse(department.getName(), employees);
+    }
+
+
+
+    // ===== FIX =====
+
+    /**
+     * Scenario: the same page, one department with its number of employees.
+     * Fix: JOIN FETCH loads the employees together with the department.
+     * What will happen: the session still closes, but the list is already loaded.
+     * Result: no error, the employees are shown.
+     */
+    public LazyExceptionResponse fixLazyExceptionWithJoinFetch() {
+        // The session is closed after this line, but the employees are already loaded
+        Department department = departmentRepository.findWithEmployees(1L).orElseThrow();
+
+        // No error here
         int employees = department.getEmployees().size();
 
         return new LazyExceptionResponse(department.getName(), employees);

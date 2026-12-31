@@ -1,4 +1,4 @@
-package com.rahul.lazy_exception.util;
+package com.rahul.slow_search.util;
 
 import org.hibernate.SessionFactory;
 import org.hibernate.stat.Statistics;

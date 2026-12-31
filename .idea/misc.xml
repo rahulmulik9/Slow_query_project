@@ -4,7 +4,7 @@
   <component name="MavenProjectsManager">
     <option name="originalFiles">
       <list>
-        <option value="$PROJECT_DIR$/2-lazy-exception/pom.xml" />
+        <option value="$PROJECT_DIR$/3-slow-search/pom.xml" />
       </list>
     </option>
   </component>

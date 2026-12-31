@@ -1,4 +1,4 @@
-package com.rahul.lazy_exception;
+package com.rahul.slow_search;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

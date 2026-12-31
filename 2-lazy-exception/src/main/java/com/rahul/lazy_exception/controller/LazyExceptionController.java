@@ -1,11 +1,11 @@
-package com.rahul.lazy_exception.controller;
+package com.rahul.slow_search.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.rahul.lazy_exception.dto.LazyExceptionResponse;
-import com.rahul.lazy_exception.service.LazyExceptionService;
+import com.rahul.slow_search.dto.LazyExceptionResponse;
+import com.rahul.slow_search.service.LazyExceptionService;
 
 import lombok.RequiredArgsConstructor;
 
@@ -25,5 +25,17 @@ public class LazyExceptionController {
     @GetMapping("/problem")
     public LazyExceptionResponse problem() {
         return lazyExceptionService.createLazyExceptionProblem();
+    }
+
+
+    // ===== FIX =====
+
+    /**
+     * http://localhost:8080/lazy-exception/fix/join-fetch
+     * Reply: department "Department 1", employees 100
+     */
+    @GetMapping("/fix/join-fetch")
+    public LazyExceptionResponse fixWithJoinFetch() {
+        return lazyExceptionService.fixLazyExceptionWithJoinFetch();
     }
 }

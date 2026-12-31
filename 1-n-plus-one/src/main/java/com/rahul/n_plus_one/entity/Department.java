@@ -1,4 +1,4 @@
-package com.rahul.lazy_exception.entity;
+package com.rahul.slow_search.entity;
 
 import java.util.ArrayList;
 import java.util.List;

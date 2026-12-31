@@ -1,4 +1,4 @@
-package com.rahul.lazy_exception.config;
+package com.rahul.slow_search.config;
 
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.jdbc.core.JdbcTemplate;
