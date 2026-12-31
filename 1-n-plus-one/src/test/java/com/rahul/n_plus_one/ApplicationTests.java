@@ -1,4 +1,4 @@
-package com.rahul.__n_plus_one;
+package com.rahul.n_plus_one;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
