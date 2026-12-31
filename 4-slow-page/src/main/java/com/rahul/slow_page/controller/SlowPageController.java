@@ -27,4 +27,15 @@ public class SlowPageController {
     public SlowPageResponse problem(@RequestParam(defaultValue = "4999") int page) {
         return slowPageService.createSlowPageProblem(page);
     }
+
+    // ===== FIX =====
+
+    /**
+     * http://localhost:8080/slow-page/fix/keyset
+     * Reply: firstId 99981, lastId 100000, plan reads only 20 rows
+     */
+    @GetMapping("/fix/keyset")
+    public SlowPageResponse fixWithKeyset(@RequestParam(defaultValue = "99980") long lastId) {
+        return slowPageService.fixSlowPageWithKeyset(lastId);
+    }
 }

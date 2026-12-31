@@ -51,4 +51,27 @@ public class SlowPageService {
         long lastId = employees.get(employees.size() - 1).getId();
         return new SlowPageResponse(firstId, lastId, timeMs, plan);
     }
+
+
+    // ===== FIX =====
+
+    /**
+     * Scenario: the same late page of the employee list.
+     * Fix: send the last id of the previous page, not a page number.
+     * What will happen: the index jumps to that id and reads the next 20 rows.
+     * Result: 20 rows read to show 20, as fast as the first page.
+     */
+    public SlowPageResponse fixSlowPageWithKeyset(long lastId) {
+        long start = System.nanoTime();
+        List<Employee> employees = employeeRepository.findTop20ByIdGreaterThanOrderByIdAsc(lastId);
+        double timeMs = (System.nanoTime() - start) / 1_000_000.0;
+
+        // Ask PostgreSQL how it runs this page
+        List<String> plan = jdbcTemplate.queryForList(
+                "EXPLAIN ANALYZE SELECT * FROM employee WHERE id > " + lastId
+                        + " ORDER BY id LIMIT " + PAGE_SIZE,
+                String.class);
+
+        return createResponse(employees, timeMs, plan);
+    }
 }

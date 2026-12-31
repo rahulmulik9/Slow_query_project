@@ -10,4 +10,6 @@ import com.rahul.slow_page.entity.Employee;
 public interface EmployeeRepository extends JpaRepository<Employee, Long> {
 
     List<Employee> findAllByOrderByIdAsc(Pageable pageable);
+
+    List<Employee> findTop20ByIdGreaterThanOrderByIdAsc(Long lastId);
 }
