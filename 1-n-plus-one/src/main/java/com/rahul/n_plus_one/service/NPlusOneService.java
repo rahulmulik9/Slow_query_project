@@ -43,4 +43,30 @@ public class NPlusOneService {
         return new NPlusOneResponse(list.size(), employees,
                 queryCounter.getQueries(), queryCounter.getTimeMs());
     }
+
+
+    // ===== FIX =====
+
+    /**
+     * Scenario: the same page, departments with the number of employees.
+     * Fix: @EntityGraph loads the employees together with the departments.
+     * What will happen: 1 query with a LEFT JOIN, and the loop sends no query.
+     * Result: 100 departments need only 1 query.
+     */
+    @Transactional(readOnly = true)
+    public NPlusOneResponse fixNPlusOneWithEntityGraph(long departments) {
+        queryCounter.start();
+
+        // 1 query, employees are already inside
+        List<Department> list = departmentRepository.findWithEmployeesByIdLessThanEqual(departments);
+
+        int employees = 0;
+        for (Department department : list) {
+            // No query here
+            employees += department.getEmployees().size();
+        }
+
+        return new NPlusOneResponse(list.size(), employees,
+                queryCounter.getQueries(), queryCounter.getTimeMs());
+    }
 }

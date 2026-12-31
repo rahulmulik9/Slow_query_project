@@ -27,4 +27,16 @@ public class NPlusOneController {
     public NPlusOneResponse problem(@RequestParam(defaultValue = "100") long departments) {
         return nPlusOneService.createNPlusOneProblem(departments);
     }
+
+
+    // ===== FIX =====
+
+    /**
+     * http://localhost:8080/n-plus-one/fix/entity-graph?departments=100
+     * Reply: departments 100, employees 10000, queries 1
+     */
+    @GetMapping("/fix/entity-graph")
+    public NPlusOneResponse fixWithEntityGraph(@RequestParam(defaultValue = "100") long departments) {
+        return nPlusOneService.fixNPlusOneWithEntityGraph(departments);
+    }
 }
