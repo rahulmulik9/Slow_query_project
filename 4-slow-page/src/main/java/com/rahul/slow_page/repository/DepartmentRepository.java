@@ -14,6 +14,7 @@ import jakarta.persistence.QueryHint;
 public interface DepartmentRepository extends JpaRepository<Department, Long> {
 
     // The hint brings back the behaviour before Hibernate 7.4
+    //after 7.4 they have fix this issue
     @QueryHints(@QueryHint(name = "org.hibernate.limitInMemory", value = "true"))
     @Query("SELECT d FROM Department d LEFT JOIN FETCH d.employees ORDER BY d.id")
     List<Department> findPageInMemory(Pageable pageable);
