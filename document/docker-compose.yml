@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: db-slow-query-practice
+    environment:
+      POSTGRES_DB: db_slow_query_practice
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5433:5432"
+    volumes:
+      - db_slow_query_data:/var/lib/postgresql/data
+
+volumes:
+  db_slow_query_data:
