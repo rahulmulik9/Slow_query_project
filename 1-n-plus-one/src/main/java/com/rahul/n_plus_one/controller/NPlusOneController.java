@@ -1,0 +1,30 @@
+package com.rahul.n_plus_one.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.rahul.n_plus_one.dto.NPlusOneResponse;
+import com.rahul.n_plus_one.service.NPlusOneService;
+
+import lombok.RequiredArgsConstructor;
+
+@RestController
+@RequestMapping("/n-plus-one")
+@RequiredArgsConstructor
+public class NPlusOneController {
+
+    private final NPlusOneService nPlusOneService;
+
+    // ===== PROBLEM =====
+
+    /**
+     * http://localhost:8080/n-plus-one/problem?departments=100
+     * Reply: departments 100, employees 10000, queries 101
+     */
+    @GetMapping("/problem")
+    public NPlusOneResponse problem(@RequestParam(defaultValue = "100") long departments) {
+        return nPlusOneService.createNPlusOneProblem(departments);
+    }
+}
