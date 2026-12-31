@@ -39,4 +39,14 @@ public class NPlusOneController {
     public NPlusOneResponse fixWithEntityGraph(@RequestParam(defaultValue = "100") long departments) {
         return nPlusOneService.fixNPlusOneWithEntityGraph(departments);
     }
+
+
+    /**
+     * http://localhost:8080/n-plus-one/fix/join-fetch?departments=100
+     * Reply: departments 100, employees 10000, queries 1
+     */
+    @GetMapping("/fix/join-fetch")
+    public NPlusOneResponse fixWithJoinFetch(@RequestParam(defaultValue = "100") long departments) {
+        return nPlusOneService.fixNPlusOneWithJoinFetch(departments);
+    }
 }
