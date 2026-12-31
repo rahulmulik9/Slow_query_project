@@ -47,4 +47,21 @@ public class SlowSearchService {
 
         return new SlowSearchResponse(employee.getName(), timeMs, plan);
     }
+
+
+    // ===== FIX =====
+
+    /**
+     * Scenario: the same search, one employee by email.
+     * Fix: an index on email.
+     * What will happen: PostgreSQL finds the email in the index and goes
+     * directly to that row.
+     * Result: Index Scan, no rows thrown away.
+     */
+    public SlowSearchResponse fixSlowSearchWithIndex() {
+        // Created only the first time, before the search time is measured
+        jdbcTemplate.execute("CREATE INDEX IF NOT EXISTS idx_employee_email ON employee (email)");
+
+        return search();
+    }
 }

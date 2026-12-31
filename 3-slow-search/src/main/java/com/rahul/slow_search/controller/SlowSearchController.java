@@ -26,4 +26,16 @@ public class SlowSearchController {
     public SlowSearchResponse problem() {
         return slowSearchService.createSlowSearchProblem();
     }
+
+    // ===== FIX =====
+
+    /**
+     * http://localhost:8080/slow-search/fix/index
+     * Reply: employee "Employee 99999", plan shows Index Scan
+     */
+    @GetMapping("/fix/index")
+    public SlowSearchResponse fixWithIndex() {
+        return slowSearchService.fixSlowSearchWithIndex();
+    }
+
 }
