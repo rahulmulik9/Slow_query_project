@@ -1,14 +1,14 @@
-package com.rahul.slow_page.service;
+package com.rahul.too_much_data.service;
 
 import java.util.List;
 
 import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Service;
 
-import com.rahul.slow_page.dto.PageWithListResponse;
-import com.rahul.slow_page.entity.Department;
-import com.rahul.slow_page.repository.DepartmentRepository;
-import com.rahul.slow_page.util.QueryCounter;
+import com.rahul.too_much_data.dto.PageWithListResponse;
+import com.rahul.too_much_data.entity.Department;
+import com.rahul.too_much_data.repository.DepartmentRepository;
+import com.rahul.too_much_data.util.QueryCounter;
 
 import lombok.RequiredArgsConstructor;
 

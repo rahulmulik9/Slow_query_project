@@ -1,11 +1,11 @@
-package com.rahul.slow_page.controller;
+package com.rahul.too_much_data.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.rahul.slow_page.dto.LazyExceptionResponse;
-import com.rahul.slow_page.service.LazyExceptionService;
+import com.rahul.too_much_data.dto.LazyExceptionResponse;
+import com.rahul.too_much_data.service.LazyExceptionService;
 
 import lombok.RequiredArgsConstructor;
 

@@ -1,10 +1,10 @@
-package com.rahul.slow_page.service;
+package com.rahul.too_much_data.service;
 
 import org.springframework.stereotype.Service;
 
-import com.rahul.slow_page.dto.LazyExceptionResponse;
-import com.rahul.slow_page.entity.Department;
-import com.rahul.slow_page.repository.DepartmentRepository;
+import com.rahul.too_much_data.dto.LazyExceptionResponse;
+import com.rahul.too_much_data.entity.Department;
+import com.rahul.too_much_data.repository.DepartmentRepository;
 
 import lombok.RequiredArgsConstructor;
 

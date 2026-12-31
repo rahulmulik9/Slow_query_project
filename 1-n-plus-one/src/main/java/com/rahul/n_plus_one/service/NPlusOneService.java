@@ -1,14 +1,14 @@
-package com.rahul.slow_page.service;
+package com.rahul.too_much_data.service;
 
 import java.util.List;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import com.rahul.slow_page.dto.NPlusOneResponse;
-import com.rahul.slow_page.entity.Department;
-import com.rahul.slow_page.repository.DepartmentRepository;
-import com.rahul.slow_page.util.QueryCounter;
+import com.rahul.too_much_data.dto.NPlusOneResponse;
+import com.rahul.too_much_data.entity.Department;
+import com.rahul.too_much_data.repository.DepartmentRepository;
+import com.rahul.too_much_data.util.QueryCounter;
 
 import lombok.RequiredArgsConstructor;
 

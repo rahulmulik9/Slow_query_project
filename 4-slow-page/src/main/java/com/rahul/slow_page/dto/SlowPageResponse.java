@@ -1,4 +1,4 @@
-package com.rahul.slow_page.dto;
+package com.rahul.too_much_data.dto;
 
 import java.util.List;
 

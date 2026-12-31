@@ -1,4 +1,4 @@
-package com.rahul.slow_page.entity;
+package com.rahul.too_much_data.entity;
 
 import java.util.ArrayList;
 import java.util.List;

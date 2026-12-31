@@ -1,13 +1,13 @@
-package com.rahul.slow_page.service;
+package com.rahul.too_much_data.service;
 
 import java.util.List;
 
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Service;
 
-import com.rahul.slow_page.dto.SlowSearchResponse;
-import com.rahul.slow_page.entity.Employee;
-import com.rahul.slow_page.repository.EmployeeRepository;
+import com.rahul.too_much_data.dto.SlowSearchResponse;
+import com.rahul.too_much_data.entity.Employee;
+import com.rahul.too_much_data.repository.EmployeeRepository;
 
 import lombok.RequiredArgsConstructor;
 

@@ -1,4 +1,4 @@
-package com.rahul.slow_page.repository;
+package com.rahul.too_much_data.repository;
 
 import java.util.List;
 
@@ -7,7 +7,7 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.jpa.repository.QueryHints;
 import org.springframework.data.repository.query.Param;
-import com.rahul.slow_page.entity.Department;
+import com.rahul.too_much_data.entity.Department;
 
 import jakarta.persistence.QueryHint;
 

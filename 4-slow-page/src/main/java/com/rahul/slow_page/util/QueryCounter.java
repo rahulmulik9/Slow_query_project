@@ -1,4 +1,4 @@
-package com.rahul.slow_page.util;
+package com.rahul.too_much_data.util;
 
 import org.hibernate.SessionFactory;
 import org.hibernate.stat.Statistics;

@@ -1,4 +1,4 @@
-package com.rahul.slow_page.config;
+package com.rahul.too_much_data.config;
 
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.jdbc.core.JdbcTemplate;
