@@ -1,7 +1,7 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" name="Application" type="Application" factoryName="Application" nameIsGenerated="true">
     <option name="MAIN_CLASS_NAME" value="com.rahul.slow_search.Application" />
-    <module name="1-n-plus-one" />
+    <module name="3-slow-search" />
     <option name="VM_PARAMETERS" value="-Duser.timezone=Asia/Kolkata" />
     <extension name="coverage">
       <pattern>

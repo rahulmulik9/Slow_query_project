@@ -1,0 +1,29 @@
+package com.rahul.slow_search.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.rahul.slow_search.dto.SlowSearchResponse;
+import com.rahul.slow_search.service.SlowSearchService;
+
+import lombok.RequiredArgsConstructor;
+
+@RestController
+@RequestMapping("/slow-search")
+@RequiredArgsConstructor
+public class SlowSearchController {
+
+    private final SlowSearchService slowSearchService;
+
+    // ===== PROBLEM =====
+
+    /**
+     * http://localhost:8080/slow-search/problem
+     * Reply: employee "Employee 99999", plan shows Seq Scan
+     */
+    @GetMapping("/problem")
+    public SlowSearchResponse problem() {
+        return slowSearchService.createSlowSearchProblem();
+    }
+}
