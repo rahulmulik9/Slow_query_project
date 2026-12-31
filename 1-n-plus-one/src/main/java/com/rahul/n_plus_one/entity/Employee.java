@@ -1,4 +1,4 @@
-package com.rahul.slow_search.entity;
+package com.rahul.slow_page.entity;
 
 import java.math.BigDecimal;
 

@@ -1,4 +1,4 @@
-package com.rahul.slow_search.util;
+package com.rahul.slow_page.util;
 
 import org.hibernate.SessionFactory;
 import org.hibernate.stat.Statistics;

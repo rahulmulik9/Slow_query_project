@@ -3,24 +3,26 @@
   <component name="CompilerConfiguration">
     <annotationProcessing>
       <profile default="true" name="Default" enabled="true" />
-      <profile name="Annotation profile for 3-slow-search" enabled="true">
+      <profile name="Annotation profile for 4-slow-page" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <processorPath useClasspath="false">
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
         </processorPath>
-        <module name="3-slow-search" />
+        <module name="4-slow-page" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
       <module name="1-n-plus-one" target="17" />
+      <module name="3-slow-search" target="17" />
     </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="1-n-plus-one" options="-parameters" />
       <module name="3-slow-search" options="-parameters" />
+      <module name="4-slow-page" options="-parameters" />
     </option>
   </component>
 </project>

@@ -1,9 +1,9 @@
-package com.rahul.slow_search.repository;
+package com.rahul.slow_page.repository;
 
 import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.EntityGraph;
-import com.rahul.slow_search.entity.Department;
+import com.rahul.slow_page.entity.Department;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 

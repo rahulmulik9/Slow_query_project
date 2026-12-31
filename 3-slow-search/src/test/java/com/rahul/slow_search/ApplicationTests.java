@@ -1,4 +1,4 @@
-package com.rahul.slow_search;
+package com.rahul.slow_page;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

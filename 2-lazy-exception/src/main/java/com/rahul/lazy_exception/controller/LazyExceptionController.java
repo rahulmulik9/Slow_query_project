@@ -1,11 +1,11 @@
-package com.rahul.slow_search.controller;
+package com.rahul.slow_page.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.rahul.slow_search.dto.LazyExceptionResponse;
-import com.rahul.slow_search.service.LazyExceptionService;
+import com.rahul.slow_page.dto.LazyExceptionResponse;
+import com.rahul.slow_page.service.LazyExceptionService;
 
 import lombok.RequiredArgsConstructor;
 

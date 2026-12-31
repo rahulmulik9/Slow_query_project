@@ -1,10 +1,10 @@
-package com.rahul.slow_search.service;
+package com.rahul.slow_page.service;
 
 import org.springframework.stereotype.Service;
 
-import com.rahul.slow_search.dto.LazyExceptionResponse;
-import com.rahul.slow_search.entity.Department;
-import com.rahul.slow_search.repository.DepartmentRepository;
+import com.rahul.slow_page.dto.LazyExceptionResponse;
+import com.rahul.slow_page.entity.Department;
+import com.rahul.slow_page.repository.DepartmentRepository;
 
 import lombok.RequiredArgsConstructor;
 

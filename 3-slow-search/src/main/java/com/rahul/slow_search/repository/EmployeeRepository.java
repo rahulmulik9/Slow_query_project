@@ -1,10 +1,10 @@
-package com.rahul.slow_search.repository;
+package com.rahul.slow_page.repository;
 
 import java.util.Optional;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import com.rahul.slow_search.entity.Employee;
+import com.rahul.slow_page.entity.Employee;
 
 public interface EmployeeRepository extends JpaRepository<Employee, Long> {
 

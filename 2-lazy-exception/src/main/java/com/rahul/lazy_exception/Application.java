@@ -1,4 +1,4 @@
-package com.rahul.slow_search;
+package com.rahul.slow_page;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

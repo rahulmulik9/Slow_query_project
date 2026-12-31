@@ -1,13 +1,13 @@
-package com.rahul.slow_search.service;
+package com.rahul.slow_page.service;
 
 import java.util.List;
 
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Service;
 
-import com.rahul.slow_search.dto.SlowSearchResponse;
-import com.rahul.slow_search.entity.Employee;
-import com.rahul.slow_search.repository.EmployeeRepository;
+import com.rahul.slow_page.dto.SlowSearchResponse;
+import com.rahul.slow_page.entity.Employee;
+import com.rahul.slow_page.repository.EmployeeRepository;
 
 import lombok.RequiredArgsConstructor;
 

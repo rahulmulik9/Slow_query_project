@@ -1,4 +1,4 @@
-package com.rahul.slow_search.config;
+package com.rahul.slow_page.config;
 
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.jdbc.core.JdbcTemplate;

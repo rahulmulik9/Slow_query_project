@@ -1,14 +1,14 @@
-package com.rahul.slow_search.service;
+package com.rahul.slow_page.service;
 
 import java.util.List;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import com.rahul.slow_search.dto.NPlusOneResponse;
-import com.rahul.slow_search.entity.Department;
-import com.rahul.slow_search.repository.DepartmentRepository;
-import com.rahul.slow_search.util.QueryCounter;
+import com.rahul.slow_page.dto.NPlusOneResponse;
+import com.rahul.slow_page.entity.Department;
+import com.rahul.slow_page.repository.DepartmentRepository;
+import com.rahul.slow_page.util.QueryCounter;
 
 import lombok.RequiredArgsConstructor;
 
