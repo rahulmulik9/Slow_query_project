@@ -26,4 +26,15 @@ public class PageWithListController {
     public PageWithListResponse problem() {
         return pageWithListService.createPageWithListProblem();
     }
+
+    // ===== FIX =====
+
+    /**
+     * http://localhost:8080/page-with-list/fix/two-queries
+     * Reply: departments 10, employees 1000, queries 2, loadedEntities 1010
+     */
+    @GetMapping("/fix/two-queries")
+    public PageWithListResponse fixWithTwoQueries() {
+        return pageWithListService.fixPageWithListWithTwoQueries();
+    }
 }

@@ -44,4 +44,25 @@ public class PageWithListService {
         return new PageWithListResponse(list.size(), employees, queryCounter.getQueries(),
                 queryCounter.getLoadedEntities(), queryCounter.getTimeMs());
     }
+
+
+    // ===== FIX =====
+
+    /**
+     * Scenario: the same page, the first 10 departments with their employees.
+     * Fix: first load the 10 ids, then load only those departments.
+     * What will happen: LIMIT runs in the database, on departments only.
+     * Result: 2 queries, 1,010 entities loaded.
+     */
+    public PageWithListResponse fixPageWithListWithTwoQueries() {
+        queryCounter.start();
+
+        // 1 query, only 10 ids
+        List<Long> ids = departmentRepository.findPageIds(PageRequest.of(0, PAGE_SIZE));
+
+        // 1 query, only these 10 departments and their employees
+        List<Department> list = departmentRepository.findWithEmployeesByIds(ids);
+
+        return createResponse(list);
+    }
 }
