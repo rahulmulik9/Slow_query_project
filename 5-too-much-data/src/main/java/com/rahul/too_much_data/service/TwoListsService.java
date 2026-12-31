@@ -76,4 +76,7 @@ public class TwoListsService {
                 queryCounter.getQueries(), rows, queryCounter.getTimeMs());
     }
 
+
+
+
 }

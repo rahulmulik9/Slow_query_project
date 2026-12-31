@@ -26,4 +26,15 @@ public class LoadingTooMuchController {
     public LoadingTooMuchResponse problem() {
         return loadingTooMuchService.createLoadingTooMuchProblem();
     }
+
+    // ===== FIX =====
+
+    /**
+     * http://localhost:8080/loading-too-much/fix/dto
+     * Reply: names 100000, queries 1, loadedEntities 0
+     */
+    @GetMapping("/fix/dto")
+    public LoadingTooMuchResponse fixWithDto() {
+        return loadingTooMuchService.fixLoadingTooMuchWithDto();
+    }
 }
